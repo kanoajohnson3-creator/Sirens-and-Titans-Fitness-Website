@@ -24,45 +24,8 @@ const coaches = [
       "Jacques coauthored Bicycling's Maximum Overload for Cyclists, a book about the ins and outs of strength and power training for cyclists. He currently holds the unofficial world record for a mile on the Versaclimber.",
     ],
   },
-  {
-    name: 'CARLOS PEREZ',
-    role: 'Strength Coach',
-    image: '/Carlos+Headshot.webp',
-    credentials: ['MS Applied Exercise Science', 'CSCS', 'TSAC-F'],
-    bio: [
-      "Carlos has over seven years of experience working with a wide range of individuals including D1 Athletes at both CSUN and USC. During his time at CSUN and USC he was able to create and lead training sessions with various team sports such as Men and Women's Golf, Women's Tennis, Men and Women's Soccer, Baseball, and more. In 2021, Carlos earned his Master's degree in Applied Exercise Science with a concentration in strength and conditioning. Carlos is both CSCS and TSAC-F certified. Growing up Carlos has played various sports including soccer, basketball, and baseball. Carlos likes to focus his training on both powerlifting and weightlifting.",
-    ],
-  },
-  {
-    name: 'CARSON CRAWFORD',
-    role: 'Strength Coach',
-    image: '/Carson+Headshot.webp',
-    credentials: ['NASM CPT', 'Yoga Alliance Certified', 'Breathwork Coach'],
-    bio: [
-      'Carson is a full-time competitive fighter and personal trainer with a background in yoga, teaching yoga since his certification through Yoga Alliance in 2014. He began his boxing career in 2017 and in May of 2023 came in 2nd Place at National Golden Gloves, which qualified him to compete at the US Olympic Trials for Boxing. He has been a personal trainer and boxing coach since 2019 and also has a background as a breathwork coach.',
-    ],
-  },
-  {
-    name: 'JULIAN LOVE',
-    role: 'Strength Coach',
-    image: '/Julian+Photo.webp',
-    imageClass: 'object-cover object-[center_15%]',
-    credentials: ['BA Exercise Science', 'Pursuing CSCS'],
-    bio: [
-      'Born and raised in Pasadena California. Julian attended Glendale Community College for two years and played on the Vaqueros football team. After Glendale he transferred to the University of Saint Mary in Leavenworth Kansas where he played on their football team and earned his Bachelor\'s degree in Exercise Science. Julian is currently the defensive line coach at Palisades Charter High School while pursuing his Certified Strength and Conditioning certification.',
-    ],
-  },
-  {
-    name: 'KANOA JOHNSON',
-    role: 'Strength Coach',
-    image: '/Kanoa%20Headshot.webp',
-    credentials: ['ISSA CPT', 'Pursuing CSCS'],
-    bio: [
-      "Kanoa began his collegiate career playing Men's Basketball for Whitman College, competing on two Conference Championship teams. After navigating the challenges of the Covid season in 2021, he took a gap year dedicated to retraining his body and mind to pursue college football. This journey led him to Graceland University where he earned a scholarship as a Safety and was honored as the Freeman Student Athlete of the Year in 2023. He graduated Magna Cum Laude in 2024 with a degree in Graphic Design and a minor in Business Management.",
-      'Kanoa is certified as a Personal Trainer and is currently working toward his CSCS certification. He has spent countless hours training alongside exceptional strength coaches throughout his basketball and football career.',
-    ],
-  },
 ]
+
 
 export default function Trainers() {
   const ref = useRef(null)
@@ -144,7 +107,7 @@ function CoachCard({
           alt={coach.name}
           fill
           loading="lazy"
-          className={coach.imageClass ?? 'object-cover'}
+          className="object-cover"
         />
       </div>
 
